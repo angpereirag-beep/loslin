@@ -37,4 +37,5 @@ else:
         iva= (subtotal-descuento*0.19)
         print(f"IVA: {iva}")
         print(f"Total {subtotal-descuento+iva}")
+        
             
